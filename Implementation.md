@@ -25,6 +25,7 @@ AR_BEGINSegment goes at the top of your `while` loop for driver control. It does
 ### Usage
 ```C
 while(true){
+
 AR_BEGINSegment();
 ```
 ## AR_GenerateMotorPower(motor, power);
@@ -37,5 +38,31 @@ AR_GenerateMotorPower adds the motor power to the queue. You have one of these f
 
 ```C
 motor[leftBack]=leftpower; //leftpower has been previously set
+
 AR_GenerateMotorPower(leftBack,leftpower); //leftBack is defined as a motor in the Motor and Sensor Setup
 ```
+
+## AR_ENDSegment();
+
+### Description
+
+AR_ENDSegment does all of the final calculation and debug log printing at the **end** of your while loop. _It should be the very last thing in your loop_
+
+### Usage
+
+```C
+AR_ENDSegment();
+}
+```
+
+# Getting your data
+
+If everything is set up properly, you should be able to drive your robot with your joystick plugged into the computer via the wireless downloader, and the code should appear in the [debug stream](http://robotc.net/w/index.php/Debug_Stream)
+
+# Other requirements
+
+## Items
+
+* A computer with RobotC
+
+* [Wireless Downloader](https://renegaderobotics.org/wireless-downloading-robotc/)
