@@ -66,3 +66,7 @@ If everything is set up properly, you should be able to drive your robot with yo
 * A computer with RobotC
 
 * [Wireless Downloader](https://renegaderobotics.org/wireless-downloading-robotc/)
+
+* Vex Cortex
+
+* Vex Joystick and Vexnets
