@@ -1,1 +1,1 @@
-If you would like to help develop Auton Rerun, feel free to do so on the Dev branch. If you have an issue, feel free to add it to Issues.
+If you would like to help develop Auton Rerun, feel free to branch from the DEV branch. If you have an issue, feel free to add it to Issues.
